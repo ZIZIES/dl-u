@@ -41,3 +41,7 @@ current version itself, nothing is pinned.
 
 one row in `build()` in `src/catalog.rs`. if it's a dir with a checksum file next to
 the images, `Source::Sums` already does it. then run `dl-u --check`.
+
+## license
+
+mit

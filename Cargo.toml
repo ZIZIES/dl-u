@@ -3,6 +3,7 @@ name = "dl-u"
 version = "0.1.0"
 edition = "2024"
 description = "tui for pulling isos, source tarballs, github releases, licenses, gitignores"
+license = "MIT"
 
 [dependencies]
 anyhow = "1.0.105"
